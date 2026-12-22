@@ -7,7 +7,7 @@ permalink: /wordhero/privacy/
 # Privacy policy
 
 **Word Hero**  
-Effective 20 October 2026
+Effective December 22, 2026
 
 Snook Studios LLC makes Word Hero, a spelling app for iPhone and iPad. It runs on iOS 17 or later. The App Store name is Word Hero. The bundle id is `com.spellingaid.app`.
 
@@ -31,15 +31,15 @@ Speech is on-device Kokoro. The spoken phrase is generated on the device. Words 
 
 ## Ads
 
-Ads are Google ads, through Google Mobile Ads.
+Ads are Google ads, through Google Mobile Ads (AdMob).
 
-Requests are child-directed and non-personalized. There is no App Tracking Transparency prompt. Word Hero does not track a child across other companies’ apps and websites. The privacy manifest sets tracking off (`NSPrivacyTracking` is false).
+Requests are child-directed, G-rated, and non-personalized (`npa=1`). There is no App Tracking Transparency prompt. Word Hero does not track a child across other companies’ apps and websites. The privacy manifest sets tracking off (`NSPrivacyTracking` is false). Device ID is not used for tracking (`NSPrivacyCollectedDataTypeTracking` is false).
 
-- A banner appears only at the top of the word-list screen. The Study and Quiz screens do not show it.
-- A short video plays after a finished study list and after a finished quiz. It does not play during Study or Quiz. If another video played in the last 3 minutes, the next one is skipped.
+- A banner appears on the Home screen and on the word-list screen. The Study and Quiz screens do not show it.
+- A short video plays after a finished study list and after a finished quiz, until Remove Ads is purchased. It does not play during Study or Quiz. If another video played in the last 3 minutes, the next one is skipped.
 - Ad content is limited to a general audience.
 
-The remove-ads purchase below is meant to turn the banner and the video off.
+The remove-ads purchase below is meant to turn the banners and the video off.
 
 ## Data the privacy manifest lists
 
@@ -52,8 +52,7 @@ Use these same types for the App Store privacy answers.
 - **Coarse Location.** Purposes: Third-Party Advertising, Analytics, and Developer’s Advertising or Marketing. The tracking flag for this type is off. Word Hero does not ask for location access.
 - **Advertising Data.** Purposes: Third-Party Advertising, Developer’s Advertising or Marketing, and Analytics. The tracking flag for this type is off.
 - **Product Interaction.** Purposes: Analytics, Developer’s Advertising or Marketing, and Third-Party Advertising. The tracking flag for this type is off.
-- **Device ID.** Purposes: Third-Party Advertising, Analytics, and Developer’s Advertising or Marketing. The tracking flag for this type is on, matching the Google Mobile Ads SDK. App-level tracking stays off: Word Hero does not track a child across other companies’ apps and websites, and it does not ask for permission to do so. This flag reflects Google Mobile Ads SDK’s own declaration: Word Hero requests are child-directed and non-personalized, and the app never requests ATT permission.
-<!-- Owner: verify this Device ID tracking flag against the Google Mobile Ads SDK. -->
+- **Device ID.** Purposes: Third-Party Advertising, Analytics, and Developer’s Advertising or Marketing. The tracking flag for this type is off (`NSPrivacyCollectedDataTypeTracking` is false). Word Hero does not use Device ID for tracking. Requests are child-directed, G-rated, and non-personalized, and the app never requests ATT permission.
 
 **Not linked to the user** (App Store: Data Not Linked to You)
 
@@ -77,8 +76,10 @@ This purchase is not on the App Store yet. The notes below are the intended beha
 - Product id: `com.spellingaid.app.removeads`
 - Intended price: $7.99. The App Store shows the price before anyone pays.
 - Family Sharing is intended to be on.
-- It is meant to remove the word-list banner and the video after a finished study list or quiz.
-- The buy button and **Restore Purchases** are on the Review screen (home screen, then Review).
+- It is meant to remove the Home and word-list banners and the video after a finished study list or quiz.
+- **Remove Ads** is on Home, Settings, and Review. **Restore Purchases** is on Settings and Review.
+- Before a purchase or a restore, Word Hero shows an **Ask a parent** math question. A grown-up needs to answer it before continuing.
+- Settings also has **Privacy Policy** and **Support** links. Those links wait for the same **Ask a parent** math question.
 - Apple handles the payment. Word Hero does not receive a card number. The App Store is the record of the purchase.
 - **Restore Purchases** uses the Apple ID that bought it. After the app is deleted and installed again, that is how the ads are meant to stay off.
 
@@ -86,11 +87,11 @@ Apple’s privacy policy: [https://www.apple.com/legal/privacy/](https://www.app
 
 ## Children
 
-The App Store category is Education. Made for Kids is off. Ads stay child-directed anyway: non-personalized, and limited to a general audience.
+The App Store category is Education. Made for Kids is off. Word Hero is not in Apple’s Kids Category. Ads stay child-directed anyway: non-personalized, G-rated, and limited to a general audience.
 
 ## Children’s privacy
 
-Word Hero is designed for children. Snook Studios LLC does not knowingly collect personal information from children. Ads are served as child-directed and non-personalized, per COPPA, via Google’s tag for child-directed treatment. A parent can contact [snookstudiosllc@outlook.com](mailto:snookstudiosllc@outlook.com) to ask a question or to request deletion of any information. Snook Studios LLC holds no data from the app, because word lists, quiz history, and voice settings stay on the device.
+Word Hero is designed for children. Snook Studios LLC does not knowingly collect personal information from children, and it does not collect personal data directly from children. Ads are served as child-directed and non-personalized, per COPPA, via Google’s tag for child-directed treatment. A parent can contact [snookstudiosllc@outlook.com](mailto:snookstudiosllc@outlook.com) to ask a question or to request deletion of any information. Snook Studios LLC holds no data from the app, because word lists, quiz history, and voice settings stay on the device.
 
 ## Contact
 
@@ -100,4 +101,4 @@ Snook Studios LLC
 
 ## Changes
 
-This policy is dated 20 October 2026. A later change will carry a new date.
+This policy is dated December 22, 2026. A later change will carry a new date.
